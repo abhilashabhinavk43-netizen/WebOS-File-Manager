@@ -1,4 +1,4 @@
-# webOS File Manager
+# WebOS File Manager
 
 Get proper File Manager, Terminal, Media Player, Image Viewer, Text Editor, HTML Viewer, and HTTP Server on rooted webOS TVs.
 
