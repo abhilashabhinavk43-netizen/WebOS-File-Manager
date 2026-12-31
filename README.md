@@ -21,8 +21,8 @@ If the app does not load properly:
 1. Open **Homebrew Channel → Settings** and select **System reboot** to restart the TV.
 2. After the TV reboots, reopen **Homebrew Channel** and wait until it finishes loading.
 3. Go to **Settings**, turn off **failsafe mode** (otherwise you will not get full access and can only write to `/tmp` in RAM), and make sure **Telnet** is turned on if needed.
-4. Open **webOS File Manager**, wait until it moves past the splash logo to the next screen, press the **Back** key on your remote, and fully close the app by clicking the dustbin (trash) icon.
-5. Reopen **webOS File Manager** and wait for it to load. This clears temporary caches/files so the app opens normally.
+4. Open **WebOS File Manager**, wait until it moves past the splash logo to the next screen, press the home button then **Back** key on your remote, and fully close the app by clicking the dustbin (trash) icon.
+5. Reopen **WebOS File Manager** and wait for it to load. This clears temporary caches/files so the app opens normally.
 
 ## Warning
 
