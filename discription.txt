@@ -1,0 +1,17 @@
+File Manager, Terminal, Media Player, HTML Viewer, Image Viewer, Text Editor, and HTTP Server for rooted webOS TVs.
+
+Functions:
+- Sidebar navigation with File Manager, Terminal, HTML Viewer, Media Player, Image Viewer, Text Editor, and HTTP Server.
+- Tap .ipk files to install packages through a Cydia/Zebra-style installer interface.
+
+Read Me First - Fixing "App Is Not Loading" Error:
+1. Open Homebrew Channel -> Settings and select System reboot.
+2. Reopen Homebrew Channel and wait until loading finishes.
+3. In Settings, turn off failsafe mode and enable Telnet if needed.
+4. Open WebOS File Manager past the splash logo, press Back, and close it from the trash/dustbin icon.
+5. Reopen WebOS File Manager to clear temporary cache files.
+
+Warning:
+- Only for fully rooted webOS devices.
+- Ensure Developer Mode app is not installed.
+- Never overwrite system partitions or delete core folders like bin.
