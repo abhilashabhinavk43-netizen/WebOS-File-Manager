@@ -8,7 +8,7 @@ Read Me First - Fixing "App Is Not Loading" Error:
 1. Open Homebrew Channel -> Settings and select System reboot.
 2. Reopen Homebrew Channel and wait until loading finishes.
 3. In Settings, turn off failsafe mode and enable Telnet if needed.
-4. Open WebOS File Manager past the splash logo, press Back, and close it from the trash/dustbin icon.
+4. Open WebOS File Manager past the splash logo, press press home button then Back, and close it from the trash/dustbin icon.
 5. Reopen WebOS File Manager to clear temporary cache files.
 
 Warning:
